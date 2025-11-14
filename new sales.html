@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Cards</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: #f5f6fa;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .cards {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      overflow: hidden;
+      width: 300px;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card-body {
+      padding: 15px;
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: bold;
+      padding: 4px 8px;
+      border-radius: 50px;
+      margin-bottom: 10px;
+      color: white;
+    }
+
+    .blue { background: #60a5fa; }
+    .purple { background: #8b5cf6; }
+    .green { background: #22c55e; }
+
+    .title {
+      font-size: 16px;
+      font-weight: bold;
+      margin-bottom: 6px;
+    }
+
+    .desc {
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 15px;
+    }
+
+    .author {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .author img {
+      width: 35px;
+      height: 35px;
+      border-radius: 50%;
+    }
+
+    .author-info {
+      font-size: 13px;
+      color: #333;
+    }
+
+    .author-info span {
+      display: block;
+      font-size: 12px;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+  <div class="cards">
+
+    <!-- Card 1 -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?w=800" alt="Car">
+      <div class="card-body">
+        <div class="tag blue">Technology</div>
+        <div class="title">Why is the Tesla Cybertruck designed the way it is?</div>
+        <div class="desc">An exploration into the truck’s polarizing design.</div>
+        <div class="author">
+          <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="author">
+          <div class="author-info">
+            Carlo Brewer
+            <span>2h ago</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800" alt="Balloons">
+      <div class="card-body">
+        <div class="tag purple">Popular</div>
+        <div class="title">How to Keep Going When You Don’t Know What’s Next</div>
+        <div class="desc">The future can be scary, but there are ways to deal with that fear.</div>
+        <div class="author">
+          <img src="https://randomuser.me/api/portraits/men/44.jpg" alt="author">
+          <div class="author-info">
+            Jenson Walter
+            <span>Yesterday</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad?w=800" alt="City">
+      <div class="card-body">
+        <div class="tag green">Guidelines</div>
+        <div class="title">10 Rules of Dashboard Design</div>
+        <div class="desc">Dashboard Design Guidelines to follow.</div>
+        <div class="author">
+          <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="author">
+          <div class="author-info">
+            Lewis Daniels
+            <span>20 Aug 2024</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
